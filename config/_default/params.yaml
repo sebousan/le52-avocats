@@ -44,7 +44,7 @@ persons:
     desktop: '75x75'
 
 # Map
-tile: 1
+tile: 4
 
 # Admin
 admin:

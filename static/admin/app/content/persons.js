@@ -10,6 +10,16 @@ import { contact } from "../fields/contact.js";
 import { body } from "../fields/body.js";
 import { t } from "../i18n/translater.js";
 
+const weight = {
+  name: "weight",
+  label: "Ordre d'affichage",
+  hint: "Les plus petits nombres apparaissent en premier au sein d'un même statut.",
+  widget: "number",
+  value_type: "int",
+  required: false,
+  i18n: "duplicate",
+};
+
 const persons = {
   name: "persons",
   folder: "content/persons",
@@ -45,6 +55,7 @@ const persons = {
     featured_image,
     contact,
     body,
+    weight,
   ],
 };
 

@@ -1,6 +1,6 @@
 ---
 isIndex: false
-draft: false
+draft: true
 title: Elise Delahaye
 persons_statutes: Collaborateur
 image:

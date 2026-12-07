@@ -1,5 +1,5 @@
 fr:
-  languageCode: fr
-  languageName: Français
+  label: Français
+  locale: fr
   title: Le 52 - cabinet d’avocats
   weight: 1

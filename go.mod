@@ -15,7 +15,7 @@ require (
 	github.com/hugolify/hugolify-theme-posts-authors v1.0.14 // indirect
 	github.com/hugolify/hugolify-theme-publications v1.3.0 // indirect
 	github.com/hugolify/hugolify-theme-publications-persons v1.1.6 // indirect
-	github.com/midzer/tobii v3.2.1+incompatible // indirect
+	github.com/midzer/tobii v3.3.1+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.3.1+incompatible // indirect
 	github.com/twbs/bootstrap v5.3.9+incompatible // indirect
 	github.com/twbs/icons v1.13.2 // indirect
